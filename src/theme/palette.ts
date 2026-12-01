@@ -1,9 +1,9 @@
 export const colors = {
-  paper: '#F6F4EE', paperLight: '#FFFFFF', paperDark: '#E8EDE3', ink: '#2F2924',
-  inkSoft: '#5E5A52', moss: '#435333', mossDark: '#3E4D31', sage: '#A8B59A',
-  terracotta: '#C05E48', wine: '#783F4A', mustard: '#D09A3A', antiqueGold: '#9B7029',
-  petrol: '#2F6466', danger: '#A4433E', success: '#477052', line: '#9B896D',
-  white: '#FFFFFF', overlay: 'rgba(35, 43, 34, 0.42)',
+  paper: '#F6F0FF', paperLight: '#FFFFFF', paperDark: '#DEF4E9', ink: '#30204D',
+  inkSoft: '#55496B', moss: '#6243AE', mossDark: '#493087', sage: '#A9EBCF',
+  terracotta: '#963E60', wine: '#832F69', mustard: '#FFD67E', antiqueGold: '#7D5421',
+  petrol: '#24635D', danger: '#A4354B', success: '#21663F', line: '#A89ABB',
+  white: '#FFFFFF', overlay: 'rgba(48, 32, 77, 0.48)',
 } as const;
 
 export const spacing = { xs: 4, sm: 8, md: 12, lg: 18, xl: 24, xxl: 32 } as const;
